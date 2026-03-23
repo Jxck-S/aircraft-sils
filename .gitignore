@@ -1,3 +1,6 @@
 .DS_Store
 *.zip
 Thumbs.db
+
+# Cached upstream archives (script re-downloads)
+rikgale/.downloads/
